@@ -52,12 +52,12 @@ The dashboard aims to answer the following business questions:
 
 Analyzed the insurance data across multiple dimensions:
 
-- Policy Type: Auto, Health, Home, Life, and Travel.
-- Claim Status: Pending, Rejected, and Settled.
-- Customer Demographics: Gender and Age Group.
-- Policy Status: Active and Inactive.
-- Financial Metrics: Premium Amount, Coverage Amount, and Claim Amount.
-- Customer Feedback: Service experience, claim processing, billing, policy transparency, and website accessibility.
+- **Policy Type:** Auto, Health, Home, Life, and Travel.
+- **Claim Status:** Pending, Rejected, and Settled.
+- **Customer Demographics:** Gender and Age Group.
+- **Policy Status:** Active and Inactive.
+- **Financial Metrics:** Premium Amount, Coverage Amount, and Claim Amount.
+- **Customer Feedback:** Service experience, claim processing, billing, policy transparency, and website accessibility.
 
 ### 4. Dashboard Development
 
@@ -103,8 +103,6 @@ Customer satisfaction depends not only on policy coverage but also on service qu
 
 The feedback highlights opportunities to improve digital accessibility, customer support, and policy communication.
 
----
-
 ### Page 2: Insurance Policy & Claims Data
 
 This page displays the underlying insurance records used for the analysis.
@@ -130,8 +128,6 @@ It provides a detailed view of customer, policy, and claim-related information.
 - Provide a foundation for the interactive dashboard.
 
 This detailed view helps maintain transparency between the underlying records and the summarized dashboard metrics.
-
----
 
 ### Page 3: Insurance Performance Dashboard
 
@@ -276,6 +272,22 @@ By combining quantitative insurance metrics with qualitative customer feedback, 
 
 ---
 
+## Dashboard Screenshots
+
+### Page 1 – Insurance Performance Overview
+
+![Prism Insurance Overview Dashboard](https://raw.githubusercontent.com/Khushi-git-ds/Sales-Analysis/main/Screenshot%202026-12-07%20222051.png)
+
+### Page 2 – Insurance Policy & Claims Data
+
+![Insurance Policy and Claims Data](https://raw.githubusercontent.com/Khushi-git-ds/Sales-Analysis/main/Screenshot%202026-12-07%20222122.png)
+
+### Page 3 – Customer Feedback Analysis
+
+![Customer Feedback Analysis](https://raw.githubusercontent.com/Khushi-git-ds/Sales-Analysis/main/Screenshot%202026-12-07%20222134.png)
+
+---
+
 ## Tools & Technologies Used
 
 - **Power BI Desktop** – Dashboard development and data visualization.
@@ -286,16 +298,9 @@ By combining quantitative insurance metrics with qualitative customer feedback, 
 
 ---
 
-## Dashboard Screenshots
+## Author
 
-### Page 1 – Customer Feedback Analysis
+**Khushi Baranwal**
 
-![Customer Feedback Analysis](Screenshots/customer-feedback.png)
-
-### Page 2 – Insurance Policy & Claims Data
-
-![Insurance Data](Screenshots/insurance-data.png)
-
-### Page 3 – Insurance Performance Dashboard
-
-![Insurance Dashboard](Screenshots/insurance-dashboard.png)
+- GitHub: [Khushi-git-ds](https://github.com/Khushi-git-ds)
+- LinkedIn: [Khushi Baranwal](https://www.linkedin.com/in/khushi-baranwal-307014379/)
