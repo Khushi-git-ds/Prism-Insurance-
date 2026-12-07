@@ -9,6 +9,12 @@ The project provides a consolidated view of insurance operations through interac
 
 The analysis covers insurance metrics across different policy types, customer age groups, genders, and claim statuses, along with qualitative customer feedback.
 
+## Live Power BI Dashboard
+
+Explore the interactive dashboard:
+
+[**View Prism Insurance Power BI Dashboard**](https://app.powerbi.com/links/gIewA9D6YN?ctid=80e8517a-22e7-411f-a9be-edfbbc275d01&pbi_source=linkShare)
+
 ---
 
 ## Problem Statement
